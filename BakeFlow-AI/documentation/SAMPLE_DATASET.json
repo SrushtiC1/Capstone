@@ -1,0 +1,77 @@
+{
+  "business_date": "2026-12-16",
+  "messages": [
+    {
+      "message_id": "seed_msg_01",
+      "customer_name": "Anjali",
+      "timestamp": "2026-12-16T09:02:00",
+      "text": "Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!"
+    },
+    {
+      "message_id": "seed_msg_02",
+      "customer_name": "Rohit",
+      "timestamp": "2026-12-16T09:15:00",
+      "text": "need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri"
+    },
+    {
+      "message_id": "seed_msg_03",
+      "customer_name": "Farhan",
+      "timestamp": "2026-12-16T09:40:00",
+      "text": "Same as last time pls"
+    },
+    {
+      "message_id": "seed_msg_04",
+      "customer_name": "Kavya",
+      "timestamp": "2026-12-16T10:05:00",
+      "text": "2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies"
+    },
+    {
+      "message_id": "seed_msg_05",
+      "customer_name": "Sneha",
+      "timestamp": "2026-12-16T10:30:00",
+      "text": "Do you do gluten free?"
+    },
+    {
+      "message_id": "seed_msg_06",
+      "customer_name": "Rohit",
+      "timestamp": "2026-12-16T11:10:00",
+      "text": "sorry make the cupcakes 12 not 6"
+    },
+    {
+      "message_id": "seed_msg_07",
+      "customer_name": "Imran",
+      "timestamp": "2026-12-16T11:45:00",
+      "text": "one and a half kg red velvet, tomorrow, pickup"
+    },
+    {
+      "message_id": "seed_msg_08",
+      "customer_name": "Divya",
+      "timestamp": "2026-12-16T12:20:00",
+      "text": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+    },
+    {
+      "message_id": "seed_msg_09",
+      "customer_name": "Anjali",
+      "timestamp": "2026-12-16T13:05:00",
+      "text": "Meera cancel my order please, plans changed"
+    },
+    {
+      "message_id": "seed_msg_10",
+      "customer_name": "Kiran",
+      "timestamp": "2026-12-16T14:30:00",
+      "text": "1 kg chocolate cake today 7pm deliver possible?"
+    },
+    {
+      "message_id": "seed_msg_11",
+      "customer_name": "Divya",
+      "timestamp": "2026-12-16T15:00:00",
+      "text": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+    },
+    {
+      "message_id": "seed_msg_12",
+      "customer_name": "Kavya",
+      "timestamp": "2026-12-16T16:10:00",
+      "text": "Paid 1000 advance on GPay"
+    }
+  ]
+}
